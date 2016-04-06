@@ -4,7 +4,7 @@
 
 C'est une étude visant à améliorer la prédiction des durées de séjours hospitaliers en exploitant la base de donnée médicale et les informations recueillies sur le patient lors de son arrivée.
 
-Le rapport complet est disponible ici !
+**Le rapport complet est disponible [ici](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Rapport_Projet_Industriel_25_Janvier_2016.pdf) !**
 
 ## Avec quels outils ?
 
