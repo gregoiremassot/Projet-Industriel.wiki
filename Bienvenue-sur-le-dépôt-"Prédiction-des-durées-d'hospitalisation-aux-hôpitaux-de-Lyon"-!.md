@@ -8,7 +8,7 @@ C'est une étude visant à améliorer la prédiction des durées de séjours hos
 
 ## Avec quels outils ?
 
-Avec R et son interface Rstudio, muni de la célèbre bibliothèque de machine learning [xgboost](https://github.com/dmlc/xgboost). Le rapport est en LaTeX.
+R et son interface Rstudio, muni de la célèbre bibliothèque de machine learning [xgboost](https://github.com/dmlc/xgboost). Le rapport est en LaTeX.
 
 ## À quelle occasion ?
 
