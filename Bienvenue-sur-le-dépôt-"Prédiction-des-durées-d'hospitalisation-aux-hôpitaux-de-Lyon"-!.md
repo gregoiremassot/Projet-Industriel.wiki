@@ -12,6 +12,6 @@ R et son interface Rstudio, muni de la célèbre bibliothèque de machine learni
 
 ## À quelle occasion ?
 
-L'étude a été réalisée pour les [Hospices Civils de Lyon (HCL)](http://www.chu-lyon.fr/web/) en partenariat avec l'école des Mines dans le cadre du "Projet industriel". Il a eu lieu entre octobre 2015 et janvier 2016.
+L'étude a été réalisée pour les [Hospices Civils de Lyon (HCL)](http://www.chu-lyon.fr/web/) en partenariat avec [l'École des Mines](http://www.mines-stetienne.fr/) dans le cadre du "Projet industriel". Il a eu lieu entre octobre 2015 et janvier 2016.
 
 Le "Projet industriel" est un travail en entreprise, à but professionnalisant, obligatoire avant le stage de fin d'études.
