@@ -1,4 +1,4 @@
-#The comprehensive report of the case study is available [here](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Rapport_Projet_Industriel_25_Janvier_2016.pdf) !
+#The comprehensive report of the case study is available [here](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Rapport_Projet_Industriel_25_Janvier_2016.pdf) (in French, for now) !
 
 ![En noir, la densité de probabilité d'un séjour du Train Data, en rouge la durée de séjour effectivement observée.](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Densite.png)
 
