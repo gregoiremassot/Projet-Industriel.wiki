@@ -12,4 +12,4 @@ R and the Rstudio GUI, with the famous machine learning library xgboost. The rep
 
 ## For what occasion ?
 
-The case study was ordered by the Hospitals in Lyon in partnership with the Ecole des Mines between ocotber 2015 and January 2016
+The case study was ordered by the Hospitals in Lyon in partnership with the Ecole des Mines between october 2015 and January 2016
