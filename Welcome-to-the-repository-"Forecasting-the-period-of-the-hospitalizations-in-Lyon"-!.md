@@ -1,5 +1,7 @@
 #The comprehensive report of the case study is available here.
 
+![En noir, la densité de probabilité d'un séjour du Train Data, en rouge la durée de séjour effectivement observée.](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Densite.png)
+
 ## What is it ?
 
 It is a case study aiming at improving the prediction of hospitalization durations by tapping in the medical database and the information gathered on the patient at his arrival.
