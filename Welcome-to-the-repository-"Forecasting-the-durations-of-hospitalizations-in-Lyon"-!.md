@@ -1,4 +1,4 @@
-# Installation guide : [ici](https://www.youtube.com/watch?v=Zkeb8AbffkQ)
+# Installation guide : [here](https://www.youtube.com/watch?v=Zkeb8AbffkQ)
 
 #The comprehensive report of the case study is available [here](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Rapport_Projet_Industriel_25_Janvier_2016.pdf) (in French, for now) !
 
