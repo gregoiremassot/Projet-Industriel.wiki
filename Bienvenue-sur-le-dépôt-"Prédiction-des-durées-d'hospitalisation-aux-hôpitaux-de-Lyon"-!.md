@@ -1,3 +1,5 @@
+# Guide d'installation : [ici](https://www.youtube.com/watch?v=Zkeb8AbffkQ)
+
 # Le rapport complet est disponible [ici](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Rapport_Projet_Industriel_25_Janvier_2016.pdf) !
 
 ![En noir, la densité de probabilité d'un séjour du Train Data, en rouge la durée de séjour effectivement observée.](https://github.com/gregoiremassot/Projet-Industriel/blob/master/Rapport%2025%20Janvier%202016/Densite.png)
